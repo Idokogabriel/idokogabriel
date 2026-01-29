@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <!-- Include header component -->
+        <div id="header"></div>
+    </header>
+
+    <main>
+        <section class="about">
+            <h1>About Me</h1>
+            <p>Hello! I'm a full stack developer with a passion for creating dynamic and responsive web applications. I have experience in both front-end and back-end development, and I enjoy working with modern technologies to build efficient and user-friendly solutions.</p>
+            
+            <h2>Background</h2>
+            <p>I graduated with a degree in Computer Science and have worked on various projects that have honed my skills in web development. My journey in tech began with a fascination for how websites work, and it has evolved into a career where I can bring ideas to life.</p>
+            
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>React, Node.js, Express</li>
+                <li>Database Management (MongoDB, MySQL)</li>
+                <li>Version Control (Git, GitHub)</li>
+                <li>Responsive Design and Accessibility</li>
+            </ul>
+
+            <h2>Experience</h2>
+            <p>Over the past few years, I have worked on several projects, ranging from small personal websites to larger applications. I thrive in collaborative environments and enjoy tackling challenges that push my skills further.</p>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Include footer component -->
+        <div id="footer"></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Load header and footer components
+        fetch('components/header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header').innerHTML = data;
+            });
+
+        fetch('components/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+</html>
